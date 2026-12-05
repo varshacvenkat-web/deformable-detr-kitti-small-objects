@@ -1,0 +1,34 @@
+#!/bin/bash
+# Great Lakes job for one ablation run.
+#   Submit:  sbatch -J baseline --export=ALL,RUN=baseline run_job.sbat
+#   RUN is one of: baseline | quarter | sizeloss | both
+#   The class account allows 1 GPU at a time and 8 h per job; train.py resumes from runs/$RUN/last.pt,
+#   so a run longer than 8 h is just several jobs chained one after another (see submit_all.sh).
+#SBATCH --account=YOUR_SLURM_ACCOUNT
+#SBATCH --partition=spgpu
+#SBATCH --gpus=1
+#SBATCH --cpus-per-task=4
+#SBATCH --mem=32G
+#SBATCH --time=08:00:00
+#SBATCH --output=logs/%x-%j.out
+
+set -e
+RUN=${RUN:?Set RUN to baseline, quarter, sizeloss or both}
+OUT=${OUT:-runs/$RUN}
+
+module load python/3.11.5          # if this fails, run `module avail python` and use the version you built the env with
+source ~/detr-env/bin/activate
+export HF_HUB_OFFLINE=1            # use the model already downloaded on the login node
+cd ~/detr_kitti
+
+case $RUN in
+  baseline) FLAGS="" ;;
+  quarter)  FLAGS="--quarter_level" ;;
+  sizeloss) FLAGS="--small_weight 2.0" ;;
+  both)     FLAGS="--quarter_level --small_weight 2.0" ;;
+  *) echo "Unknown RUN=$RUN"; exit 1 ;;
+esac
+
+nvidia-smi
+python train.py --image_dir data/image_2 --train_json data/kitti_train.json --val_json data/kitti_val.json \
+  --out_dir "$OUT" $FLAGS $EXTRA
