@@ -70,12 +70,16 @@ To use the saved predictions with `find_examples.py`, first `gunzip results/seed
 
 ## AI assistance
 
-As required by the course, we document AI use. We used Claude (Anthropic) throughout the project.
-The following artifacts were generated with Claude and then run, checked and adapted by the team:
-`src/train.py`, `src/collect_results.py`, `src/collect_seeds.py`, `src/find_examples.py`, all files in `slurm/`,
-the notebooks in `notebooks/`, the charts in `figures/`, and this README. The qualitative image in
-`figures/example_small_cyclist.png` was produced by `find_examples.py` from our model's predictions.
-All reported numbers come from our own training runs.
+As required by the course, we document all AI use. The project idea, the two proposed changes (a stride-4 level and a
+size-aware loss), and the experimental design were ours, from our proposal and TA feedback. We used Claude (Anthropic)
+to help us learn DETR and Deformable DETR and to generate an initial implementation of our design, which we used as
+the framework for the project. The team set up the environment, ran, debugged and adapted the code on the Great Lakes
+cluster, chose the training and evaluation settings, ran all 8 training runs, and analyzed the results.
+
+AI-generated artifacts (then run, checked and adapted by the team): `src/train.py`, `src/collect_results.py`,
+`src/collect_seeds.py`, `src/find_examples.py`, the files in `slurm/`, the notebooks in `notebooks/`, the charts in
+`figures/`, and a first draft of this README. `figures/example_small_cyclist.png` was produced by `find_examples.py`
+from our model's predictions. All reported numbers come from our own training runs.
 
 ## Acknowledgments
 
