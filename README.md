@@ -71,15 +71,14 @@ To use the saved predictions with `find_examples.py`, first `gunzip results/seed
 
 ## AI assistance
 
-As required by the course, we document all AI use (a summary of our key prompts and Claude's outputs is in Appendix A of our final report, `report/report_varshv_jessxili_nkhian_wztang.pdf`). The project idea, the two proposed modifications (a stride-4 feature level and a size-aware loss), and the experimental design came from our proposal and TA feedback. Our models were initialized from the publicly available COCO-pretrained Deformable DETR weights released by Zhu et al. (2021), which are pretrained network weights rather than generative AI output.
+This section mirrors the AI Use Statement in our final report (`report/report_varshv_jessxili_nkhian_wztang.pdf`). A summary of our key prompts and Claude's outputs is in Appendix A of the report.
 
-We used Claude (Anthropic) for:
-* **Planning and background research:** Outlining an initial task timeline and clarifying DETR, Deformable DETR, multi-scale deformable attention, Hungarian matching, and COCO metrics.
-* **Implementation syntax and cluster housekeeping:** Providing initial coding syntax guidance for the stride-4 (`C2`) feature level and size-aware loss, plus starter Slurm templates (`run_job.sbat`, `submit_all.sh`, `submit_seed.sh`) for Great Lakes.
-* **Result interpretation, figures, and editing feedback:** Walking through COCO metric breakdowns, suggesting figure/LaTeX equation layouts, and giving grammar/formatting feedback on report and slide drafts.
-* **Related-work references:** Suggesting two related-work references (copy-paste augmentation, Kisantal et al. 2019; SAHI, Akyon et al. 2022) and their BibTeX entries, which the team verified before citing.
+Our models were initialized from the publicly available COCO-pretrained Deformable DETR weights released by Zhu et al. (2021); these are pretrained network weights, not generative AI output. We used Claude (Anthropic) in the following ways:
 
-The team configured the Great Lakes environment, modified the Slurm scripts locally for our cluster paths/settings, adapted, integrated, and debugged all model and data-pipeline code, selected all hyperparameters, ran all 8 training runs, wrote the CVPR report text and presentation speaker script (using AI only for the editing feedback, layout ideas, and reference suggestions above), and analyzed all results. All reported numbers come from our own training runs.
+* **Planning and research:** for initial project timeline/workload planning, conceptual background on DETR and Deformable DETR, guidance on setting up the KITTI data pipeline, and interpreting our experimental results.
+* **Implementation and cluster scripts:** for initial coding syntax guidance on our two architectural changes (the stride-4 feature level and size-aware loss) and starter Slurm templates for Great Lakes (`run_job.sbat`, `submit_all.sh`, `submit_seed.sh`). All code was adapted, integrated, run, and debugged by the team, and all reported results come from our own training runs.
+* **Editing, figures, and slides:** for editing feedback (clarity, grammar, and formatting), figure/LaTeX equation layout ideas, and presentation slide layout suggestions. The team wrote and revised all final text and speaker scripts independently and is responsible for all content.
+**Not AI-generated:** the project idea and both proposed architectural changes, the experimental design, the full integrated codebase and data pipeline, our environment-specific Slurm modifications, all training runs and numerical results, the entire presentation speaker script, and the main report text.
 
 ## Acknowledgments
 
