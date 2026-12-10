@@ -53,7 +53,7 @@ notebooks/            data download/conversion and first DETR experiments (Colab
 results/seed42/, results/seed43/   per-run final metrics, training logs, val predictions (gzipped)
 results/results_seeds.csv, results_summary.csv   all 8 runs; mean ± spread per model
 figures/              result charts and a qualitative example
-report/               CVPR-format final report (LaTeX)
+report/               final report (CVPR format, PDF)
 ```
 
 ## Reproduce
