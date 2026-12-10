@@ -84,3 +84,5 @@ Our models were initialized from the publicly available COCO-pretrained Deformab
 
 KITTI images are from the KITTI Vision Benchmark Suite (Geiger et al., CVPR 2012), licensed CC BY-NC-SA 3.0.
 Pretrained weights from Deformable DETR (Zhu et al., ICLR 2021) via Hugging Face.
+
+
