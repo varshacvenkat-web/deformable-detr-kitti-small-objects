@@ -71,11 +71,16 @@ To use the saved predictions with `find_examples.py`, first `gunzip results/seed
 
 ## AI assistance
 
-As required by the course, we document all AI use. The project idea, the two proposed changes (a stride-4 level and a
-size-aware loss), and the experimental design were ours, from our proposal and TA feedback. We used Claude (Anthropic)
-to help us learn DETR and Deformable DETR and to generate an initial implementation of our design, which we used as
-the framework for the project. The team set up the environment, ran, debugged and adapted the code on the Great Lakes
-cluster, chose the training and evaluation settings, ran all 8 training runs, and analyzed the results. All reported numbers come from our own training runs.
+## AI assistance
+
+As required by the course, we document all AI use (a full prompt-and-response log is also included in Appendix A of our final report). The project idea, the two proposed modifications (a stride-4 feature level and a size-aware loss), and the experimental design came from our proposal and TA feedback. Our models were initialized from the publicly available COCO-pretrained Deformable DETR weights released by Zhu et al. (2021), which are pretrained network weights rather than generative AI output.
+
+We used Claude (Anthropic) for:
+* **Planning and background research:** Outlining an initial task timeline and clarifying DETR, Deformable DETR, multi-scale deformable attention, Hungarian matching, and COCO metrics.
+* **Implementation syntax and cluster housekeeping:** Providing initial coding syntax guidance for the stride-4 (`C2`) feature level and size-aware loss, plus starter Slurm templates (`run_job.sbat`, `submit_all.sh`, `submit_seed.sh`) for Great Lakes.
+* **Result interpretation, figures, and editing feedback:** Walking through COCO metric breakdowns, suggesting figure/LaTeX equation layouts, and giving grammar/formatting feedback on report and slide drafts.
+
+The team configured the Great Lakes environment, modified the Slurm scripts locally for our cluster paths/settings, adapted, integrated, and debugged all model and data-pipeline code, selected all hyperparameters, ran all 8 training runs, wrote the CVPR report and presentation speaker script independently, and analyzed all results. All reported numbers come from our own training runs.
 
 ## Acknowledgments
 
