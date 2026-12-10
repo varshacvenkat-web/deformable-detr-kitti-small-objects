@@ -50,7 +50,8 @@ src/
   find_examples.py    qualitative figures: small objects found by one model, missed by another
 slurm/                Great Lakes (Slurm) job + submission scripts
 notebooks/            data download/conversion and first DETR experiments (Colab)
-results/seed42/       per-run final metrics, training logs, val predictions (gzipped)
+results/seed42/, results/seed43/   per-run final metrics, training logs, val predictions (gzipped)
+results/results_seeds.csv, results_summary.csv   all 8 runs; mean ± spread per model
 figures/              result charts and a qualitative example
 report/               CVPR-format final report (LaTeX)
 ```
@@ -66,7 +67,7 @@ python src/train.py --image_dir data/image_2 --train_json data/kitti_train.json 
 # On Slurm: SLURM_ACCOUNT=<account> bash slurm/submit_all.sh 2
 ```
 Flags: no flags = baseline; `--quarter_level` = + 1/4 level; `--small_weight 2.0` = + size-aware loss.
-To use the saved predictions with `find_examples.py`, first `gunzip results/seed42/*/val_predictions.json.gz`.
+To use the saved predictions with `find_examples.py`, first `gunzip results/seed*/*/val_predictions.json.gz`.
 
 ## AI assistance
 
