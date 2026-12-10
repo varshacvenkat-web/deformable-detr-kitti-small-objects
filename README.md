@@ -78,8 +78,6 @@ Our models were initialized from the publicly available COCO-pretrained Deformab
 * **Planning and research:** for initial project timeline/workload planning, conceptual background on DETR and Deformable DETR, guidance on setting up the KITTI data pipeline, and interpreting our experimental results.
 * **Implementation and cluster scripts:** for initial coding syntax guidance on our two architectural changes (the stride-4 feature level and size-aware loss) and starter Slurm templates for Great Lakes (`run_job.sbat`, `submit_all.sh`, `submit_seed.sh`). All code was adapted, integrated, run, and debugged by the team, and all reported results come from our own training runs.
 * **Editing, figures, and slides:** for editing feedback (clarity, grammar, and formatting), figure/LaTeX equation layout ideas, and presentation slide layout suggestions. The team wrote and revised all final text and speaker scripts independently and is responsible for all content.
-* **Related-work references:** suggesting two related-work references (copy-paste augmentation, Kisantal et al. 2019; SAHI, Akyon et al. 2022) and their BibTeX entries, which the team verified before citing.
-
 **Not AI-generated:** the project idea and both proposed architectural changes, the experimental design, the full integrated codebase and data pipeline, our environment-specific Slurm modifications, all training runs and numerical results, the entire presentation speaker script, and the main report text.
 
 ## Acknowledgments
