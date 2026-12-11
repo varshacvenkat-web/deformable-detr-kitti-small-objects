@@ -1,6 +1,6 @@
 # Small-Object Detection with Deformable DETR on KITTI
 
-EECS 442 (Computer Vision, Fall 2026) final project, University of Michigan.
+EECS 442 (Computer Vision, Fall 2026) final project, University of Michigan. 
 Team: Varsha Venkatapathy, Jessica Xiao, Nidhi Khiantani, Weizhou Tang.
 
 Distant pedestrians and cyclists are tiny in driving images and are often missed by transformer detectors.
